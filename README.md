@@ -151,7 +151,7 @@ Every new build needs its permissions again. `KEEP_PERMISSIONS=1 ./build.sh --in
 
 ## More for the Mac
 
-[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterPreview](https://github.com/sombolian/BetterPreview) (window previews on Apple’s Dock) · BetterDock (a Dock with one icon per app, coming soon) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
+[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterPreview](https://github.com/sombolian/BetterPreview) (window previews on Apple’s Dock) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
 
 ## License
 
