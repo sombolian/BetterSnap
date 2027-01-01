@@ -124,7 +124,8 @@ class BetterApp: NSObject, NSApplicationDelegate {
     /// It does quit the app but does not always open it again, so the app sees
     /// to that itself. A second copy started by macOS just hands over to this one.
     func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
-        if outlivesItsWindows, launched, !restarting, !leaves, window != nil || staysInDock, !Self.quitComesFromPrivacySettings, !Self.quitHasReason {
+        // Without its permissions it has no work to go on with.
+        if outlivesItsWindows, launched, permissions.requiredGranted, !restarting, !leaves, window != nil || staysInDock, !Self.quitComesFromPrivacySettings, !Self.quitHasReason {
             closeOtherWindows()
             closeWindow()
             stayedBehind()
@@ -136,6 +137,11 @@ class BetterApp: NSObject, NSApplicationDelegate {
         openNewCopy { _ in NSApp.reply(toApplicationShouldTerminate: true) }
         return .terminateLater
     }
+
+    #if DEBUG
+    /// As after a launch, without a window on anybody's screen.
+    func pretendLaunched() { launched = true }
+    #endif
 
     /// For good, whatever is open.
     @objc final func quitForGood() {
