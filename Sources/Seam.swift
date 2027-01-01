@@ -55,6 +55,8 @@ protocol SnipEditorPresenting: AnyObject {
     var hasUnsavedWork: Bool { get }
     /// Brings the unsaved window forward, because the user tried to quit.
     func showUnsavedWork()
+    /// Closes every window. Only when nothing is unsaved.
+    func closeAll()
 }
 
 /// What the editor half asks of the capture half.

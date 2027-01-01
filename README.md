@@ -140,7 +140,7 @@ Yes, all of them can be changed in the settings, and *Full screen* and *Repeat l
 
 ### Where is the app after I close the window?
 
-It waits for its shortcuts. There is no menu bar icon. Open BetterSnap again to see your recent snips and the settings.
+It waits for its shortcuts. There is no menu bar icon. Open BetterSnap again to see your recent snips and the settings. Quitting it from the Dock or with ⌘Q only closes its windows, so the keys keep working. To quit it completely, use the power button in its window.
 
 <p align="center"><img src="docs/images/window.png" width="620" alt="The BetterSnap window with recent snips"></p>
 

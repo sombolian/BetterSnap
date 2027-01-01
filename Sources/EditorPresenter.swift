@@ -49,6 +49,8 @@ final class EditorPresenter: SnipEditorPresenting {
 
     var hasUnsavedWork: Bool { windows.values.contains { $0.model.hasChanges } }
 
+    func closeAll() { windows.values.forEach { $0.close() } }
+
     func showUnsavedWork() {
         guard let window = windows.values.first(where: \.model.hasChanges) else { return }
         window.present()

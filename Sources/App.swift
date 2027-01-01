@@ -112,6 +112,13 @@ final class SnapApp: BetterApp {
     private var hasOpenEditors = false
     override var staysInDock: Bool { hasOpenEditors }
 
+    /// Its keys have to work whether or not one of its windows is open.
+    override var outlivesItsWindows: Bool { true }
+    override func closeOtherWindows() { editor.closeAll() }
+    override func stayedBehind() {
+        toast(preferences.settings.shortcuts[.area].map { "BetterSnap is still ready. Press \($0.label) to snip." } ?? "BetterSnap is still ready.", symbol: "viewfinder")
+    }
+
     @objc(application:openURLs:) func open(_ application: NSApplication, urls: [URL]) {
         let snips = urls.filter(\.isFileURL).compactMap { url in
             SnipExport.load(url).map { Snip(image: $0.image, scale: $0.scale) }
@@ -192,7 +199,7 @@ final class SnapApp: BetterApp {
         recording = nil
         switch result {
         case .success(let movie):
-            if quitAfterRecording { NSApp.terminate(nil); return }
+            if quitAfterRecording { quitForGood(); return }
             MovieFrame.first(of: movie) { [weak self] frame in
                 guard let self else { return }
                 if let frame { preview.show(.movie(movie, frame), on: screen) } else { toast("Saved to \(movie.deletingLastPathComponent().lastPathComponent)") }
