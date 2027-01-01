@@ -4,9 +4,13 @@
 <p align="center"><a href="https://github.com/sombolian/BetterSnap/releases/latest"><img src="docs/images/download.svg" height="44" alt="Download BetterSnap for Mac"></a></p>
 <p align="center"><sub>Free and open source · macOS 14 or later · Apple silicon</sub></p>
 
-![A screenshot in the editor, with an arrow, a note and a highlighted line](docs/images/editor.png)
+![Animation: the screen dims, a part of a web page is selected, its preview slides in, and the Hebrew and English text in it is selected and copied](docs/images/snip.gif)
 
 Press **⌥⇧S**, drag, let go. The screenshot is on the clipboard, and a small preview waits in the corner: click it to edit, drag it into any app, or ignore it.
+
+- **[Copy text](#copy-text-from-a-screenshot-in-18-languages)** from anything you can see, also in Hebrew and Arabic.
+- **[Mark up](#mark-up-a-screenshot)** with arrows, text, highlighter and blur.
+- **[Record](#record-the-screen-scroll-and-the-rest)** the screen, or scroll a whole page into one picture.
 
 ## Copy text from a screenshot, in 18 languages
 
@@ -18,8 +22,6 @@ Press **⌥⇧T** and drag over any text, or open a snip and click the text butt
 - **Right to left works.** Hebrew and Arabic come out in the order you would type them, with English words, prices and dates where they belong.
 - **Everything stays on your Mac.** The text recognition is part of the app and of macOS. Nothing is uploaded, and it works without internet.
 - **Links, QR codes and tables** are recognized too. **Quick redact** covers email addresses and phone numbers; look the result over before you share it.
-
-![The same page in English, with two lines selected](docs/images/text.png)
 
 <details>
 <summary><b>How well does it read?</b></summary>
@@ -40,15 +42,24 @@ Most of the other lines have one wrong character. These are clean drawn pictures
 **Where it still fails:** a single short line of Greek can come out as nonsense, and very large Greek, Arabic or Tamil headings lose letters. An icon beside a word is sometimes read as a letter. Handwriting wasn’t tested.
 </details>
 
-## Everything else
+## Mark up a screenshot
+
+Click the preview and the editor opens. Highlight a line, write next to it, point at it with an arrow, and blur what nobody should see.
+
+![Animation: a line is highlighted, a note and an arrow are added, an email address is blurred, and the picture is copied](docs/images/mark.gif)
+
+- **Tools.** Pen, highlighter, eraser, arrows and shapes, text, numbered steps, spotlight and crop.
+- **Hide things.** Blur, pixels or solid black. For passwords and the like take black: nothing can be read back from it.
+- **Change your mind.** Marks can be moved and changed as long as the editor is open, and there is undo and redo.
+- **More in the menu.** Rotate, resize, adjust the colors, put it on a background, remove the background, or combine several pictures.
+
+## Record the screen, scroll, and the rest
 
 - **Four ways to snip.** Rectangle, window, full screen or freeform.
 - **Record.** Press **⌥⇧R** and choose an area. Pause, stop, add your microphone or the Mac’s sound. You get an MP4.
 - **Scrolling screenshot.** Drag over a page and it scrolls by itself into one tall picture.
-- **Mark up.** Pen, highlighter, arrows, shapes, text, numbered steps, blur, spotlight, crop.
 - **Small helpers.** Repeat the last area, start after 3, 5 or 10 seconds, pick a color, measure in pixels, or pin a snip on top of everything.
 
-<p align="center"><img src="docs/images/snip.png" width="760" alt="Selecting part of a dimmed screen, with the size in pixels"></p>
 <p align="center"><img src="docs/images/toolbar.png" width="560" alt="The snipping toolbar with rectangle, window, full screen, freeform, copy text and record"></p>
 
 ## Install
@@ -119,7 +130,9 @@ The model takes 54 MB. It is loaded only for text that needs it and leaves memor
 
 ### Can I use other shortcuts?
 
-Yes, all of them can be changed in the settings.
+Yes, all of them can be changed in the settings, and *Full screen* and *Repeat last area* can have one too.
+
+<p align="center"><img src="docs/images/settings.png" width="620" alt="The settings of BetterSnap: shortcuts for a new snip, full screen, repeat last area, copy text and record the screen"></p>
 
 ### What about other screenshot apps?
 
@@ -151,7 +164,7 @@ Every new build needs its permissions again. `KEEP_PERMISSIONS=1 ./build.sh --in
 
 ## More for the Mac
 
-[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterPreview](https://github.com/sombolian/BetterPreview) (window previews on Apple’s Dock) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
+[BetterSwitch](https://github.com/sombolian/BetterSwitch) (Alt+Tab with window pictures) · [BetterPreview](https://github.com/sombolian/BetterPreview) (window previews on Apple’s Dock) · [BetterDock](https://github.com/sombolian/BetterDock) (a Dock with one icon per app, widgets, and a live card that shows your music, timers and what just happened) · [LidAwake](https://github.com/sombolian/lidawake-mac) (keep a closed MacBook awake)
 
 ## License
 
